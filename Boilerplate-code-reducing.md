@@ -94,7 +94,8 @@ Finally, you need to execute the constructed query and get results:
 var persons = queryable.Skip(start).Take(length).ToList();
 ```
 
-But wait, what if you need to query data from another table with different model type and different properties?.. 
+But wait, what if you need to query data from another table with different model type and different properties? 
+What if you need individual column search and ordering by multiple columns?
 
 YOU HAVE TO WRITE SIMILAR CODE AGAIN.
 
