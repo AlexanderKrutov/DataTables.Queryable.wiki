@@ -99,7 +99,7 @@ What if you need individual column search and ordering by multiple columns?
 
 YOU HAVE TO WRITE SIMILAR CODE AGAIN.
 
-It is a endless headpain, right?
+It is an endless headpain, right?
 
 ## After using DataTables.Queryable
 
