@@ -30,7 +30,13 @@ It is a endless headpain, right?
 
 Everything you need is a couple of lines:
 
-```
+```cs
+var request = new DataTablesRequest<Person>(Request.QueryString);
+using (var ctx = new DatabaseContext())
+{
+    var persons = ctx.Persons.ToPagedList(request);
+    return JsonDataTable(persons);
+}
 ```
 
 _Spend more time to write the business logic and enjoy!_
