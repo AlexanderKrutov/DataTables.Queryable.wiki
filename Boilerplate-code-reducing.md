@@ -1,6 +1,6 @@
 ## Wanna to see how DataTables.Queryable helps to reduce boilerplate code?
 
-#### Before using DataTables.Queryable
+### Before using DataTables.Queryable
 
 Usually, if you use [datatables.net](https://datatables.net/) on a client side, your server-side code looks like this:
 
@@ -26,7 +26,7 @@ YOU HAVE TO WRITE SIMILAR CODE AGAIN.
 
 It is a endless headpain, right?
 
-#### After using DataTables.Queryable
+### After using DataTables.Queryable
 
 Everything you need is a couple of lines:
 
