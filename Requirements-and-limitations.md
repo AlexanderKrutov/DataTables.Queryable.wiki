@@ -2,7 +2,7 @@
 
 There are few points that you should take in account when use DataTables.Queryable:
 
-## 1.
+## 1. columnDefs: data/name
 You should specify `data` or/and `name` for each column in `columnDefs` section of datatables configuration:
 
 ```js
@@ -20,7 +20,7 @@ var table = $('#table').DataTable({
     ]
 });
 ```
-## 2.
+## 2. Properties names matching 
 Model type used on server side should have public properties with same names as `data` or/and `name` on client side:
 
 ```cs
@@ -34,7 +34,7 @@ public class Person
 }
 ```
 
-## 3.
+## 3. EF limitations
 If you use [[custom filtering]] or [[modified search predicates]] features of DataTables.Queryable with Entity Framework, please remember that only limited number of expressions can be translated to SQL queries.
 
 * Do not use custom C# functions in predicates:
