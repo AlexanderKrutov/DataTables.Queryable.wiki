@@ -5,7 +5,7 @@
 Usually, if you use [datatables.net](https://datatables.net/) on a client side, your server-side code looks like this:
 
 ```cs
-// Step 1: parse incoming datatbles.net request
+// Step 1: parse incoming datatables.net request
 
 var searchString = Request.QueryString["search[value]"];
 var orderColumnIndex = Request.QueryString["order[0][column]"];
