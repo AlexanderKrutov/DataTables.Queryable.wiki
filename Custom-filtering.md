@@ -4,9 +4,19 @@ Sometimes it's needed to pass additional parameters anlong with datatables.net r
 
 For example, we need to pass a value of checkbox with meaning 'OnVacation' and filter persons by this flag.
 
-First you need to add extra parameter to the datatables.net request as described here: ...
-```jscript
+
+First you need to add extra paramter to the request by manipulating the `data` object [as described here](https://datatables.net/reference/option/ajax):
+
+```javascript
 // client-side code (JavaScript)
+$('#example').dataTable({
+    "ajax": {
+        "url": "/DataTables/Sample",
+        "data": function ( d ) {
+            d.onVacation = $('#chk-onvacation').val();
+        }
+    }
+});
 ```
 
 Then we need to specify custom filter predicate for the DataTables.Queryable request:
