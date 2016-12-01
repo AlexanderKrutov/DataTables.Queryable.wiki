@@ -9,6 +9,7 @@ First you need to add extra paramter to the request by manipulating the `data` o
 
 ```javascript
 // client-side code (JavaScript)
+
 $('#example').dataTable({
     "ajax": {
         "url": "/DataTables/Sample",
@@ -23,6 +24,7 @@ Then we need to specify custom filter predicate for the DataTables.Queryable req
 
 ```cs
 // server-side code (C#)
+
 var checkboxValue = bool.Parse(request["onVacation"]);
 request.CustomFilterPredicate = p => p.OnVacation == checkboxValue;
 ```
