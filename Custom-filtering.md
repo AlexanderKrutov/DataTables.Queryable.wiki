@@ -13,7 +13,7 @@ $('#example').dataTable({
     "ajax": {
         "url": "/DataTables/Sample",
         "data": function ( d ) {
-            d.onVacation = $('#chk-onvacation').val();
+            d.onVacation = $('#checkbox-on-vacation').is(":checked");
         }
     }
 });
@@ -23,7 +23,7 @@ Then we need to specify custom filter predicate for the DataTables.Queryable req
 
 ```cs
 // server-side code (C#)
-var checkboxValue = request["onVacation"] == "on";
+var checkboxValue = bool.Parse(request["onVacation"]);
 request.CustomFilterPredicate = p => p.OnVacation == checkboxValue;
 ```
 
