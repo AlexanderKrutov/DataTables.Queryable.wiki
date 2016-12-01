@@ -27,9 +27,12 @@ The difference can be easily seen on the example how the resulting LINQ query is
 
 ```cs
 var queryable = ctx.Persons
-   .Where(customSearchPredicate)                      // CustomFilterPredicate 
-   .Where(
+   .Where(p => customSearchPredicate(p))              // CustomFilterPredicate 
+   .Where(p =>
        p.Name.StartsWith(globalSearchValue)     ||    // GlobalSearchPredicate 
        p.Position.StartsWith(globalSearchValue) ||    // GlobalSearchPredicate 
-       p.Office.StartsWith(globalSearchValue));       // GlobalSearchPredicate 
+       p.Office.StartsWith(globalSearchValue)         // GlobalSearchPredicate
+   );       
 ```
+
+As you can see the `CustomFilterPredicate` applied first and foremost.
