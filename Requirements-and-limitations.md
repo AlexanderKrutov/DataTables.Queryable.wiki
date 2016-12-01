@@ -6,6 +6,7 @@ There are few points that you should take in account when use DataTables.Queryab
 You should specify `data` or/and `name` for each column in `columnDefs` section of datatables configuration:
 
 ```js
+// client-side code (JavaScript)
 var table = $('#table').DataTable({
     serverSide: true,
     order: [[0, "asc"]],
@@ -24,6 +25,7 @@ var table = $('#table').DataTable({
 Model type used on server side should have public properties with same names as `data` or/and `name` on client side:
 
 ```cs
+// server-side code (C#)
 public class Person
 {
     public string Name { get; set; }
