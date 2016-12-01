@@ -57,13 +57,17 @@ request.Columns[p => p.Name]
     .GlobalSearchPredicate = p => p.Name.StartsWith(request.GlobalSearchValue);
 ```
 
-* Do not use complex type conversions
+* ***Do not use complex type conversions***
 ```cs
 // will not work!
+request.Columns[p => p.StartDate]
+    .GlobalSearchPredicate = (p) => p.StartDate.ToString("dd-MM-yyyy").StartsWith(request.GlobalSearchValue);
 
 ```
-* Do not use regular expressions
+* ***Do not use regular expressions***
 ```cs
 // will not work!
-
+var regex = new Regex(request.GlobalSearchValue);
+request.Columns[p => p.Name]
+    .GlobalSearchPredicate = (p) => regex.IsMatch(p.Name);
 ```
