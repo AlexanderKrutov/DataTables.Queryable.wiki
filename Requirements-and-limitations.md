@@ -39,7 +39,7 @@ public class Person
 ## EF limitations
 If you use [[custom filtering]] or [[modified search predicates]] features of DataTables.Queryable with Entity Framework, please remember that only limited number of expressions can be translated to SQL queries.
 
-* Do not use custom C# functions in predicates:
+* ***Do not use custom C# functions in predicates:***
 ```cs
 private bool MyMatcherFunction(Person p, string textToMatch)
 {
