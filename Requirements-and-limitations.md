@@ -41,8 +41,20 @@ If you use [[custom filtering]] or [[modified search predicates]] features of Da
 
 * Do not use custom C# functions in predicates:
 ```cs
-// will not work!
+private bool MyMatcherFunction(Person p, string textToMatch)
+{
+    return p.Name.StartsWith(textToMatch);
+}
 
+...
+
+// will not work!
+request.Columns[p => p.Name]
+    .GlobalSearchPredicate = p => MyMatcherFunction(p, request.GlobalSearchValue);
+
+// this is OK
+request.Columns[p => p.Name]
+    .GlobalSearchPredicate = p => p.Name.StartsWith(request.GlobalSearchValue);
 ```
 
 * Do not use complex type conversions
