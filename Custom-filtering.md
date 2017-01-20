@@ -5,7 +5,7 @@ Sometimes it's needed to pass additional parameters along with datatables.net re
 For example, we need to pass a value of checkbox with meaning 'OnVacation' and filter persons by this flag.
 
 
-First you need to add extra paramter to the request by manipulating the `data` object [as described here](https://datatables.net/reference/option/ajax):
+First you need to add extra parameter to the request by manipulating the `data` object [as described here](https://datatables.net/reference/option/ajax):
 
 ```javascript
 // client-side code (JavaScript)
