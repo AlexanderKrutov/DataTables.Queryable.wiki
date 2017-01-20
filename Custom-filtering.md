@@ -1,6 +1,6 @@
 ## When to use custom filtering
 
-Sometimes it's needed to pass additional parameters anlong with datatables.net request and filter an `IQueryable` with these parameters' values. DataTables.Queryable supports such functionality too.
+Sometimes it's needed to pass additional parameters along with datatables.net request and filter an `IQueryable` with these parameters' values. DataTables.Queryable supports such functionality too.
 
 For example, we need to pass a value of checkbox with meaning 'OnVacation' and filter persons by this flag.
 
