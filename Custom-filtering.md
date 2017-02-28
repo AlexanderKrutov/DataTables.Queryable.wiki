@@ -47,4 +47,4 @@ var queryable = ctx.Persons
    );       
 ```
 
-As you can see the `CustomFilterPredicate` applied first and foremost.
+As you can see the `CustomFilterPredicate` applied first and foremost to all columns. `GlobalSearchPredicate` constructed with logical `OR` and applied to individual columns.
