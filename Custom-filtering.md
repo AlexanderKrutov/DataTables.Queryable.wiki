@@ -39,7 +39,7 @@ The difference can be easily seen on the example how the resulting LINQ query is
 
 ```cs
 var queryable = ctx.Persons
-   .Where(p => customSearchPredicate(p))              // CustomFilterPredicate 
+   .Where(p => customFilterPredicate(p))              // CustomFilterPredicate 
    .Where(p =>
        p.Name.StartsWith(globalSearchValue)     ||    // GlobalSearchPredicate 
        p.Position.StartsWith(globalSearchValue) ||    // GlobalSearchPredicate 
